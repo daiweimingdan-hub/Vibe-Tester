@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .hide-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .hide-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .font-data-mono {
+    font-family: 'JetBrains Mono', monospace;
+  }
+  .bento-card {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 1.5rem;
+    box-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.05), 0 1px 2px -1px rgb(0 0 0 / 0.05);
+  }
+  .bento-card-dark {
+    background-color: #0f172a;
+    color: #ffffff;
+    border-radius: 1.5rem;
+    box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+  }
+  .bento-card-indigo {
+    background-color: #4f46e5;
+    color: #ffffff;
+    border-radius: 1.5rem;
+    box-shadow: 0 10px 25px -5px rgb(79 70 229 / 0.25);
+  }
+}
+
+:root {
+  --color-background: #f8fafc;
+  --color-surface-elevated: #ffffff;
+  --color-border-muted: #e2e8f0;
+  --color-text-dimmed: #64748b;
+  --color-market-up: #10b981;
+  --color-market-down: #ef4444;
+  --color-primary-container: #4f46e5;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--color-background);
+  color: #0f172a;
+}
+

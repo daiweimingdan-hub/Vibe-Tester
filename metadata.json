@@ -1,0 +1,6 @@
+{
+  "name": "Markets",
+  "description": "Real-time financial markets terminal with indices, stocks, crypto, forex, futures, economic news, and watchlists.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
